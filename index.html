@@ -10,17 +10,24 @@
 
   <header>
     <h1>Motivation & Resilience</h1>
-    <p>Take a breath, shift your perspective, and choose one small step forward.</p>
+    <p>How are you feeling right now? Pick a focus or browse all prompts.</p>
   </header>
 
+  <nav class="mood-bar" aria-label="Filter by mood">
+    <button class="mood-pill active" data-mood="All">All</button>
+    <button class="mood-pill" data-mood="Overwhelmed">Overwhelmed</button>
+    <button class="mood-pill" data-mood="Setback">Hit a Setback</button>
+    <button class="mood-pill" data-mood="Self-Doubt">Self-Doubt</button>
+    <button class="mood-pill" data-mood="Burned Out">Burned Out</button>
+  </nav>
+
   <main class="cards-grid" id="cardsContainer">
-    <!-- Cards load here automatically from app.js -->
+    <!-- Cards load here dynamically -->
   </main>
 
   <div class="controls">
-    <button class="btn-primary" id="refreshBtn" aria-label="Load new resilience prompts">
-      ↻ New Prompts
-    </button>
+    <button class="btn-primary" id="refreshBtn">↻ New Prompts</button>
+    <button class="btn-secondary" id="toolkitToggleBtn">❤️ Saved Toolkit (<span id="savedCount">0</span>)</button>
   </div>
 
   <script src="app.js"></script>

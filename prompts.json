@@ -1,86 +1,82 @@
 [
-  [
-    {
-      "category": "Perspective",
-      "text": "A setback is data, not a verdict. You haven't failed; you've just found one approach that doesn't work yet."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Write down just ONE tiny thing you can control about this situation in the next 10 minutes."
-    },
-    {
-      "category": "Grounding",
-      "text": "Drop your shoulders away from your ears. Inhale for 4 seconds, hold for 4, and exhale slowly for 6."
-    }
-  ],
-  [
-    {
-      "category": "Perspective",
-      "text": "You don't have to climb the whole mountain today. You only need to take the next step in front of you."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Pick the single smallest task on your list, set a 5-minute timer, and only commit to working until it rings."
-    },
-    {
-      "category": "Grounding",
-      "text": "Name 3 things you can see right now, 2 things you can physically feel, and 1 sound you can hear."
-    }
-  ],
-  [
-    {
-      "category": "Perspective",
-      "text": "Confidence doesn't come before hard things—it is built by surviving them."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Recall one past challenge you thought you wouldn't get through—and remind yourself how you handled it."
-    },
-    {
-      "category": "Grounding",
-      "text": "Place one hand on your chest, take a slow deep breath, and repeat: 'I can handle this one moment at a time.'"
-    }
-  ],
-  [
-    {
-      "category": "Perspective",
-      "text": "Making a mistake means you are actively trying and learning—not sitting on the sidelines."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Ask yourself: 'If a close friend made this exact mistake, what is the first encouraging thing I would tell them?'"
-    },
-    {
-      "category": "Grounding",
-      "text": "Unclench your jaw, take a sip of cold water, and let out one long, audible sigh."
-    }
-  ],
-  [
-    {
-      "category": "Perspective",
-      "text": "Rest is not quitting. Recharging your battery is part of the work required to keep going."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Step away from your screen or workspace for 3 full minutes—stretch, look out a window, or walk to another room."
-    },
-    {
-      "category": "Grounding",
-      "text": "Press both feet flat against the floor and notice the solid ground supporting you right now."
-    }
-  ],
-  [
-    {
-      "category": "Perspective",
-      "text": "Every skill you find easy today was once something you didn't know how to do at all."
-    },
-    {
-      "category": "Micro-Action",
-      "text": "Break your biggest worry into a messy bullet list so it lives on paper instead of spinning in your head."
-    },
-    {
-      "category": "Grounding",
-      "text": "Close your eyes for 15 seconds and visualize yourself a week from now, having already made it through today."
-    }
-  ]
+  {
+    "mood": "Setback",
+    "cards": [
+      { "category": "Perspective", "text": "A setback is data, not a verdict. You haven't failed; you've just found one approach that doesn't work yet." },
+      { "category": "Micro-Action", "text": "Write down just ONE tiny thing you can control about this situation in the next 10 minutes." },
+      { "category": "Grounding", "text": "Drop your shoulders away from your ears. Inhale for 4 seconds, hold for 4, and exhale slowly for 6." }
+    ]
+  },
+  {
+    "mood": "Overwhelmed",
+    "cards": [
+      { "category": "Perspective", "text": "You don't have to climb the whole mountain today. You only need to take the next step in front of you." },
+      { "category": "Micro-Action", "text": "Pick the single smallest task on your list, set a 5-minute timer, and only commit to working until it rings." },
+      { "category": "Grounding", "text": "Name 3 things you can see right now, 2 things you can physically feel, and 1 sound you can hear." }
+    ]
+  },
+  {
+    "mood": "Self-Doubt",
+    "cards": [
+      { "category": "Perspective", "text": "Confidence doesn't come before hard things—it is built by surviving them." },
+      { "category": "Micro-Action", "text": "Recall one past challenge you thought you wouldn't get through—and remind yourself how you handled it." },
+      { "category": "Grounding", "text": "Place one hand on your chest, take a slow deep breath, and repeat: 'I can handle this one moment at a time.'" }
+    ]
+  },
+  {
+    "mood": "Setback",
+    "cards": [
+      { "category": "Perspective", "text": "Making a mistake means you are actively trying and learning—not sitting on the sidelines." },
+      { "category": "Micro-Action", "text": "Ask yourself: 'If a close friend made this exact mistake, what is the first encouraging thing I would tell them?'" },
+      { "category": "Grounding", "text": "Unclench your jaw, take a sip of cold water, and let out one long, audible sigh." }
+    ]
+  },
+  {
+    "mood": "Burned Out",
+    "cards": [
+      { "category": "Perspective", "text": "Rest is not quitting. Recharging your battery is part of the work required to keep going." },
+      { "category": "Micro-Action", "text": "Step away from your screen or workspace for 3 full minutes—stretch, look out a window, or walk to another room." },
+      { "category": "Grounding", "text": "Press both feet flat against the floor and notice the solid ground supporting you right now." }
+    ]
+  },
+  {
+    "mood": "Overwhelmed",
+    "cards": [
+      { "category": "Perspective", "text": "Every skill you find easy today was once something you didn't know how to do at all." },
+      { "category": "Micro-Action", "text": "Break your biggest worry into a messy bullet list so it lives on paper instead of spinning in your head." },
+      { "category": "Grounding", "text": "Close your eyes for 15 seconds and visualize yourself a week from now, having already made it through today." }
+    ]
+  },
+  {
+    "mood": "Self-Doubt",
+    "cards": [
+      { "category": "Perspective", "text": "Don't compare your behind-the-scenes struggle to someone else's highlight reel." },
+      { "category": "Micro-Action", "text": "List 3 small things you have accomplished or learned over the past month, no matter how minor they seem." },
+      { "category": "Grounding", "text": "Roll your shoulders back slowly 3 times and take one deep breath into your belly." }
+    ]
+  },
+  {
+    "mood": "Setback",
+    "cards": [
+      { "category": "Perspective", "text": "A 'no' or a closed door is redirection, not the end of your story." },
+      { "category": "Micro-Action", "text": "Take one lesson or piece of feedback from this experience and write down how you can use it next time." },
+      { "category": "Grounding", "text": "Rub your palms together until they feel warm, then gently rest them over your eyes for 10 seconds." }
+    ]
+  },
+  {
+    "mood": "Burned Out",
+    "cards": [
+      { "category": "Perspective", "text": "Slow progress is still progress. Plants don't visibly grow every hour, yet they still bloom." },
+      { "category": "Micro-Action", "text": "Spend just 2 minutes tidying up your immediate workspace or clearing off your desk." },
+      { "category": "Grounding", "text": "Look at an object across the room and focus on its exact color, shape, and texture for 10 seconds." }
+    ]
+  },
+  {
+    "mood": "Overwhelmed",
+    "cards": [
+      { "category": "Perspective", "text": "Done and imperfect beats stuck and waiting for the 'right' moment." },
+      { "category": "Micro-Action", "text": "Do the absolute easiest, lowest-effort version of the task you've been putting off." },
+      { "category": "Grounding", "text": "Stretch your arms straight up toward the ceiling, hold for 5 seconds, and let them drop loosely." }
+    ]
+  }
 ]
